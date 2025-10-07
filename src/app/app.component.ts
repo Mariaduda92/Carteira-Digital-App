@@ -1,11 +1,8 @@
-import { Component } from '@angular/core';
-import { IonApp, IonRouterOutlet } from '@ionic/angular/standalone';
+import { AppRoutingModule } from './app-routing.module';
 
-@Component({
-  selector: 'app-root',
-  templateUrl: 'app.component.html',
-  imports: [IonApp, IonRouterOutlet],
-})
-export class AppComponent {
-  constructor() {}
-}
+imports: [
+  BrowserModule,
+  IonicModule.forRoot(),
+  AppRoutingModule,
+  ...
+]

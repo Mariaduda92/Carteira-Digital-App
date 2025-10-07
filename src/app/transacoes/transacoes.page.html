@@ -1,0 +1,11 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Nova Transação</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+  <ion-input placeholder="Descrição" [(ngModel)]="descricao"></ion-input>
+  <ion-input placeholder="Valor" [(ngModel)]="valor" type="number"></ion-input>
+  <ion-button expand="full" (click)="adicionarTransacao()">Adicionar</ion-button>
+</ion-content>
