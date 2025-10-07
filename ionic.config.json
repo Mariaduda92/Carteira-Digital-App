@@ -1,0 +1,7 @@
+{
+  "name": "carteira-digital",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
